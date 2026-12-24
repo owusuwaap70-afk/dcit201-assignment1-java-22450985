@@ -1,1 +1,47 @@
-# dcit201-assignment1-java-22450985
+# DCIT 201 Assignment 1 — Java OOP
+
+**Name:** Nsiah Priscilla Owusuwaa  
+**Student ID:** 22450985  
+**Public repository:** https://github.com/owusuwaap70-afk/dcit201-assignment1-java-22450985
+
+## Requirements
+- Java 16 or later.
+- Open a terminal in the relevant question folder.
+- Compile with `javac *.java` and run the test class shown below.
+
+## Question 1 — Encapsulation
+```bash
+cd q1-encapsulation
+javac *.java
+java WalletTest
+```
+The test covers valid and invalid deposits, wrong and correct PIN withdrawals, transfer, insufficient balance, daily limit, PIN change, invalid phone number, and final wallet balances.
+
+**Output:**
+```
+Valid deposit: true
+Invalid deposit: false
+Wrong PIN withdrawal: false
+Successful withdrawal: true
+Transfer to Kojo: true
+Withdrawal above balance: false
+Withdrawal breaking daily limit: false
+Change PIN: true
+Invalid phone caught: Phone number must be 10 digits and start with 0.
+
+Final wallets:
+Ama Mensah (024****567): GHS 5500.00
+Kojo Asare (055****321): GHS 1000.00
+```
+
+**README answer:** `balance` has no setter because changes must pass through methods that enforce wallet rules. There is no PIN getter because revealing a PIN would expose a security credential. If `balance` were public, outside code could change it to an invalid value, bypass withdrawal limits, or make the balance inconsistent with the transaction history.
+
+## Question 2 — Inheritance
+
+## Question 3 — Polymorphism
+
+## Question 4 — Abstraction
+
+## AI statement
+I used Claude to guide me through GitHub and Git commands, explain the
+assignment, give examples, check my screenshots and organise this README.
