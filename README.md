@@ -120,3 +120,39 @@ Kojo Asare worked 170.0 hours.
 Esi Boateng recorded sales of GHS 10000.00.
 Yaw Owusu receives a fixed stipend.
 ```
+## Question 4 — Abstraction
+```bash
+cd q4-abstraction
+javac *.java
+java NotificationTest
+```
+The test includes SMS, email, push, an invalid recipient, and an SMS longer than 160 characters.
+
+**Output:**
+```text
+Sending notifications:
+SMS to 0241234567 | Message: Your registration has been com... | Cost: GHS 0.05
+Email to student@example.com | Message: Your course registration detai... | Cost: GHS 0.00
+Push notification to tok_123456789 | Message: You have a new notice from the... | Cost: GHS 0.00
+FAILED: Invalid recipient for SMS.
+SMS to 0557654321 | Message: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA... | Cost: GHS 0.10
+
+Total cost of valid notifications: GHS 0.15
+
+Scheduling eligible notifications:
+SMS scheduled for 2026-12-25 09:00 to 0241234567
+Email scheduled for 2026-12-25 09:00 to student@example.com
+SMS scheduled for 2026-12-25 09:00 to 0557654321
+```
+
+**README answer:** `Notification` is abstract because it represents a general notification and leaves channel-specific behavior to subclasses. It cannot be instantiated directly. `Schedulable` is an interface because it describes an optional capability: SMS and email can be scheduled, while push notifications are not schedulable in this assignment.
+
+If you try `new Notification("someone", "hello")`, compilation fails because `Notification` is abstract and its abstract methods have no implementation in the base class.
+
+**Compiler error:**
+```text
+NotificationTest.java:4: error: Notification is abstract; cannot be instantiated
+        new Notification("someone", "hello");
+        ^
+1 error
+```
