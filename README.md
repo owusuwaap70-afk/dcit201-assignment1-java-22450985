@@ -102,3 +102,21 @@ java PayrollTest
 The test prints all employees, total payroll, both bonus method forms, and a description for each employee.
 
 **README answer:** Compile-time polymorphism is shown by the overloaded `calculateBonus` methods, where the compiler selects a method based on its arguments. Run-time polymorphism is shown when methods such as `calculatePay()` and `getRole()` are overridden and selected according to the actual object at run time. Although the array type is `Employee[]`, each element refers to a subclass object, so the overridden method for that object's class runs.
+
+**Output:**
+```text
+ID: ST001 | Name: Ama Mensah | Role: Salaried | Pay: GHS 5000.00
+ID: ST002 | Name: Kojo Asare | Role: Hourly | Pay: GHS 5250.00
+ID: ST003 | Name: Esi Boateng | Role: Commission | Pay: GHS 3000.00
+ID: ST004 | Name: Yaw Owusu | Role: Intern | Pay: GHS 1200.00
+
+Total payroll: GHS 14450.00
+10% bonus for Ama Mensah: GHS 500.00
+15% bonus for Ama Mensah: GHS 750.00
+
+Descriptions:
+Ama Mensah receives a fixed monthly salary.
+Kojo Asare worked 170.0 hours.
+Esi Boateng recorded sales of GHS 10000.00.
+Yaw Owusu receives a fixed stipend.
+```
