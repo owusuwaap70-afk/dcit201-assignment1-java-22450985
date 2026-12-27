@@ -45,3 +45,43 @@ Kojo Asare (055****321): GHS 1000.00
 ## AI statement
 I used Claude to guide me through GitHub and Git commands, explain the
 assignment, give examples, check my screenshots and organise this README.
+## Question 2 — Inheritance
+```bash
+cd q2-inheritance
+javac *.java
+java VehicleTest
+```
+The test stores each vehicle type in a `Vehicle[]` and prints details and the fare for a 20 km journey.
+
+**Output:**
+```text
+Reg: GR-1000-26 | Capacity: 20
+Fare for 20 km: GHS 35.00
+
+Reg: GR-1234-24 | Capacity: 15 | Route: Legon - Madina
+Fare for 20 km: GHS 19.00
+
+Reg: GR-2222-25 | Capacity: 4 | A/C: Yes
+Fare for 20 km: GHS 45.60
+
+Reg: GR-3333-25 | Capacity: 45 | Company: ABC Transport
+Fare for 20 km: GHS 50.00
+
+Reg: GR-4444-25 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: Yes
+Fare for 20 km: GHS 97.50
+```
+
+**Class hierarchy:**
+```text
+Vehicle
+├── Trotro
+├── Taxi
+└── IntercityBus
+    └── VipBus
+```
+
+**Final-method experiment:** `getRegistrationNumber()` is declared `final` in `Vehicle`, so `Taxi` cannot override it.
+
+```text
+(paste your real compiler error here)
+```
