@@ -92,3 +92,13 @@ Taxi.java:22: error: registrationNumber has private access in Vehicle
         return registrationNumber;
                ^
 2 errors
+```
+## Question 3 — Polymorphism
+```bash
+cd q3-polymorphism
+javac *.java
+java PayrollTest
+```
+The test prints all employees, total payroll, both bonus method forms, and a description for each employee.
+
+**README answer:** Compile-time polymorphism is shown by the overloaded `calculateBonus` methods, where the compiler selects a method based on its arguments. Run-time polymorphism is shown when methods such as `calculatePay()` and `getRole()` are overridden and selected according to the actual object at run time. Although the array type is `Employee[]`, each element refers to a subclass object, so the overridden method for that object's class runs.
