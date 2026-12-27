@@ -84,4 +84,11 @@ Vehicle
 
 ```text
 (paste your real compiler error here)
-```
+```Taxi.java:21: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public final String getRegistrationNumber() {
+                        ^
+  overridden method is final
+Taxi.java:22: error: registrationNumber has private access in Vehicle
+        return registrationNumber;
+               ^
+2 errors
